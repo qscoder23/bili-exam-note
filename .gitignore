@@ -1,0 +1,70 @@
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ── Virtual environment ──
+.venv/
+venv/
+env/
+
+# ── Environment & secrets ──
+.env
+*.pem
+*.key
+
+# ── Testing ──
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# ── Root debug scripts (keep tests/ tracked) ──
+/test_ytdlp_*.py
+
+# ── Generated output ──
+vault_output/
+demo-vault/
+*-vault/
+
+# ── Temp / cache ──
+data/
+*.m4a
+*.wav
+*.mp3
+*.tmp
+-.ai-zh.*
+
+# ── IDE & editors ──
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── OS junk ──
+.DS_Store
+Thumbs.db
+
+# ── Local IDE / editor config ──
+.claude/
+.agents/
+.cursor/
+.codex/
+.gemini/
+
+# ── Local planning / project artifacts ──
+.planning/
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+
+# ── Generated manifests ──
+*-manifest.yaml
+test-manifest.yaml
+
+# ── Documentation & screenshots (local only) ──
+docs/
